@@ -1,2 +1,2 @@
-harmony-lab/Cargo.lock
-harmony-lab/target
+/target
+/*.AppImage

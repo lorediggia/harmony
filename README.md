@@ -1,11 +1,15 @@
-
 <div align="center">
 
-| | | 
+<img src="assets/icon.svg" width="96">
+
+# Harmony
+
+scales, chords and voicings on piano and guitar
+
+| <img src="assets/screenshots/piano.jpg" width="420"> | <img src="assets/screenshots/guitar.jpg" width="420"> |
 |:---:|:---:|
-| <img src="assets/piano.jpg" width="260"> | <img src="assets/guitar.jpg" width="260"> |
 | *piano* | *guitar* |
-    
+
 </div>
 
 ## · audio dependencies
@@ -19,7 +23,7 @@
 
 ## · install
 
-grab `harmony.AppImage` from [releases](https://github.com/lorediggia/harmony-lab/releases) 
+grab `harmony.AppImage` from [releases](https://github.com/lorediggia/harmony/releases) 
 
 ```bash
 chmod +x harmony.AppImage && ./harmony.AppImage
@@ -28,8 +32,7 @@ chmod +x harmony.AppImage && ./harmony.AppImage
 ## · build from source
 
 ```bash
-git clone https://github.com/lorediggia/harmony-lab.git
-cd harmony-lab/harmony-lab
+git clone https://github.com/lorediggia/harmony.git
+cd harmony
 cargo run --release
 ```
-
